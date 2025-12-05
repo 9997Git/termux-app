@@ -1,0 +1,43 @@
+# Игнорируемые файлы для статического сайта
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Бэкапы
+*.bak
+*.backup
+
+# Node modules (если используется сборщик)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Сборка (если используется)
+dist/
+build/
+*.min.css
+*.min.js
+
+# Окружение
+.env
+.env.local
+.env.*.local
